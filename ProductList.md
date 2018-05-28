@@ -1,4 +1,4 @@
-This is a list of products created by the package.
+This is a list of products created using the package.
 
 ### [BrianCriswell](https://github.com/BrianCriswell)
 * [_WotBS: Player's Guide_](http://www.rpgnow.com/product/242812/War-of-the-Burning-Sky-5E-Players-Guide)
