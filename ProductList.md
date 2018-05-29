@@ -10,3 +10,9 @@ This is a list of products created using the package.
 * [Monastic Traditions](http://www.dmsguild.com/product/231175/Monastic-Traditions-Monk-Subclasses)
 * [Druid Cricles](http://www.dmsguild.com/product/233075/Druid-Circle-Druid-Subclasses)
 * [Bard Colleges](http://www.dmsguild.com/product/233071/Bard-Colleges-Bard-Subclasses)
+
+### [Vladimir Arabadzhi](https://github.com/Vladar4)
+* [SPA1: Mad Mage's Mansion](https://www.dmsguild.com/product/190278/SPA1-Mad-Mages-Mansion)
+* [SPA2: Goblins vs. Kobolds](https://www.dmsguild.com/product/195187/SPA2-Goblins-vs-Kobolds)
+* [SPA3: Crypt of the Elven King](https://www.dmsguild.com/product/201124/SPA3-Crypt-of-the-Elven-King)
+* [Gaming & Gambling](https://www.dmsguild.com/product/196366/Gaming--Gambling)
