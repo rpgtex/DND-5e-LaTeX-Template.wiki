@@ -1,11 +1,12 @@
 This is a list of products created using the package.
 
 ### [BrianCriswell](https://github.com/BrianCriswell)
-* [_WotBS: Player's Guide_](http://www.rpgnow.com/product/242812/War-of-the-Burning-Sky-5E-Players-Guide)
-* [_WotBS: Campaign Guide_](http://www.rpgnow.com/product/242811/War-of-the-Burning-Sky-5E-Campaign-Guide)
-* [_WotBS: The Scouring of Gate Pass_](http://www.rpgnow.com/product/242808/War-of-the-Burning-Sky-5E-1-The-Scouring-of-Gate-Pass)
+* [_WotBS: Player's Guide_](http://www.rpgnow.com/product/242812)
+* [_WotBS: Campaign Guide_](http://www.rpgnow.com/product/242811)
+* [_WotBS: The Scouring of Gate Pass_](http://www.rpgnow.com/product/242808)
 * [_WotBS: The Indomitable Fire Forest of Innenotdar_](http://www.rpgnow.com/m/product/246746)
 * [_WotBS: Shelter from the Storm_](https://www.rpgnow.com/m/product/252365)
+* [_WotBS: The Mad King's Banquet_](https://www.rpgnow.com/product/259853)
 
 ### [Raphaël Proust](https://raphael-proust.github.io/)
 * [Monastic Traditions](http://www.dmsguild.com/product/231175/Monastic-Traditions-Monk-Subclasses)
