@@ -1,12 +1,13 @@
 This is a list of products created using the package.
 
 ### [BrianCriswell](https://github.com/BrianCriswell)
-* [_WotBS: Player's Guide_](http://www.rpgnow.com/product/242812)
-* [_WotBS: Campaign Guide_](http://www.rpgnow.com/product/242811)
-* [_WotBS: The Scouring of Gate Pass_](http://www.rpgnow.com/product/242808)
-* [_WotBS: The Indomitable Fire Forest of Innenotdar_](http://www.rpgnow.com/m/product/246746)
-* [_WotBS: Shelter from the Storm_](https://www.rpgnow.com/m/product/252365)
-* [_WotBS: The Mad King's Banquet_](https://www.rpgnow.com/product/259853)
+* [_WotBS: Player's Guide_](https://www.drivethrurpg.com/product/242812)
+* [_WotBS: Campaign Guide_](https://www.drivethrurpg.com/product/242811)
+* [_WotBS: The Scouring of Gate Pass_](https://www.drivethrurpg.com/product/242808)
+* [_WotBS: The Indomitable Fire Forest of Innenotdar_](https://www.drivethrurpg.com/product/246746)
+* [_WotBS: Shelter from the Storm_](https://www.drivethrurpg.com/product/252365)
+* [_WotBS: The Mad King's Banquet_](https://www.drivethrurpg.com/product/259853)
+* [_WotBS: The Monastery of Two Winds_](https://www.drivethrurpg.com/product/269352)
 
 ### [Raphaël Proust](https://raphael-proust.github.io/)
 * [Monastic Traditions](http://www.dmsguild.com/product/231175/Monastic-Traditions-Monk-Subclasses)
