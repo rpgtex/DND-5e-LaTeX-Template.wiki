@@ -8,6 +8,7 @@ This is a list of products created using the package.
 * [_WotBS: Shelter from the Storm_](https://www.drivethrurpg.com/product/252365)
 * [_WotBS: The Mad King's Banquet_](https://www.drivethrurpg.com/product/259853)
 * [_WotBS: The Monastery of Two Winds_](https://www.drivethrurpg.com/product/269352)
+* [_WotBS: Tears of the Burning Sky_](https://www.drivethrurpg.com/product/280236)
 
 ### [Raphaël Proust](https://raphael-proust.github.io/)
 * [Monastic Traditions](http://www.dmsguild.com/product/231175/Monastic-Traditions-Monk-Subclasses)
