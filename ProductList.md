@@ -12,7 +12,7 @@ This is a list of products created using the package.
 
 ### [Raphaël Proust](https://raphael-proust.github.io/)
 * [Monastic Traditions](http://www.dmsguild.com/product/231175/Monastic-Traditions-Monk-Subclasses)
-* [Druid Cricles](http://www.dmsguild.com/product/233075/Druid-Circle-Druid-Subclasses)
+* [Druid Circles](http://www.dmsguild.com/product/233075/Druid-Circle-Druid-Subclasses)
 * [Bard Colleges](http://www.dmsguild.com/product/233071/Bard-Colleges-Bard-Subclasses)
 
 ### [Vladimir Arabadzhi](https://github.com/Vladar4)
