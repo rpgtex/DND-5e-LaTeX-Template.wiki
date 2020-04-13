@@ -1,6 +1,6 @@
 This is a list of products created using the package.
 
-### [BrianCriswell](https://github.com/BrianCriswell)
+### [Brian Criswell](https://github.com/BrianCriswell)
 * [_WotBS: Player's Guide_](https://www.drivethrurpg.com/product/242812)
 * [_WotBS: Campaign Guide_](https://www.drivethrurpg.com/product/242811)
 * [_WotBS: The Scouring of Gate Pass_](https://www.drivethrurpg.com/product/242808)
@@ -9,6 +9,7 @@ This is a list of products created using the package.
 * [_WotBS: The Mad King's Banquet_](https://www.drivethrurpg.com/product/259853)
 * [_WotBS: The Monastery of Two Winds_](https://www.drivethrurpg.com/product/269352)
 * [_WotBS: Tears of the Burning Sky_](https://www.drivethrurpg.com/product/280236)
+* [_WotBS: O, Wintry Song of Agony_](https://www.drivethrurpg.com/product/309788)
 
 ### [Raphaël Proust](https://raphael-proust.github.io/)
 * [Monastic Traditions](http://www.dmsguild.com/product/231175/Monastic-Traditions-Monk-Subclasses)
