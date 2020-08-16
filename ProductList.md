@@ -21,3 +21,6 @@ This is a list of products created using the package.
 * [SPA2: Goblins vs. Kobolds](https://www.dmsguild.com/product/195187/SPA2-Goblins-vs-Kobolds)
 * [SPA3: Crypt of the Elven King](https://www.dmsguild.com/product/201124/SPA3-Crypt-of-the-Elven-King)
 * [Gaming & Gambling](https://www.dmsguild.com/product/196366/Gaming--Gambling)
+
+### [I Reyes](https://github.com/Darkade)
+* [Arcane Moon](https://www.dmsguild.com/product/323672/Arcane-Moon)
