@@ -10,6 +10,9 @@ This is a list of products created using the package.
 * [_WotBS: The Monastery of Two Winds_](https://www.drivethrurpg.com/product/269352)
 * [_WotBS: Tears of the Burning Sky_](https://www.drivethrurpg.com/product/280236)
 * [_WotBS: O, Wintry Song of Agony_](https://www.drivethrurpg.com/product/309788)
+* [_WotBS: The Festival of Dreams_](https://www.drivethrurpg.com/product/325328)
+* [_WotBS: Sleep, Ye Cursed Child_](https://www.drivethrurpg.com/product/332094)
+* [_WotBS: Under the Eye of the Tempest_](https://www.drivethrurpg.com/product/341940)
 
 ### [Raphaël Proust](https://raphael-proust.github.io/)
 * [Monastic Traditions](http://www.dmsguild.com/product/231175/Monastic-Traditions-Monk-Subclasses)
