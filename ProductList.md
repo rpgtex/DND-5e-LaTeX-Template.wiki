@@ -24,3 +24,6 @@ This is a list of products created using the package.
 
 ### [I Reyes](https://github.com/Darkade)
 * [Arcane Moon](https://www.dmsguild.com/product/323672/Arcane-Moon)
+
+### [T.M. van Dalen](https://github.com/timvdalen)
+* [Trouble in Wealdham](https://www.dmsguild.com/product/350176/Trouble-in-Wealdham)
