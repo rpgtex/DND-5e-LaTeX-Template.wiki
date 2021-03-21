@@ -9,6 +9,7 @@ This is a list of products created using the package.
 * [_WotBS: The Mad King's Banquet_](https://www.drivethrurpg.com/product/259853)
 * [_WotBS: The Monastery of Two Winds_](https://www.drivethrurpg.com/product/269352)
 * [_WotBS: Tears of the Burning Sky_](https://www.drivethrurpg.com/product/280236)
+* [_WotBS: Trial of Echoed Souls_](https://www.drivethrurpg.com/product/294413)
 * [_WotBS: O, Wintry Song of Agony_](https://www.drivethrurpg.com/product/309788)
 * [_WotBS: The Festival of Dreams_](https://www.drivethrurpg.com/product/325328)
 * [_WotBS: Sleep, Ye Cursed Child_](https://www.drivethrurpg.com/product/332094)
