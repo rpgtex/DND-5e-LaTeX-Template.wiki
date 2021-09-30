@@ -14,6 +14,8 @@ This is a list of products created using the package.
 * [_WotBS: The Festival of Dreams_](https://www.drivethrurpg.com/product/325328)
 * [_WotBS: Sleep, Ye Cursed Child_](https://www.drivethrurpg.com/product/332094)
 * [_WotBS: Under the Eye of the Tempest_](https://www.drivethrurpg.com/product/341940)
+* [_WotBS: The Beating of the Aquiline Heart_](https://www.drivethrurpg.com/product/368105)
+* [_Seas of Zeitgeist_](https://www.enworld.org/resources/seas-of-zeitgeist-5e.1601/)
 
 ### [Raphaël Proust](https://raphael-proust.github.io/)
 * [Monastic Traditions](http://www.dmsguild.com/product/231175/Monastic-Traditions-Monk-Subclasses)
