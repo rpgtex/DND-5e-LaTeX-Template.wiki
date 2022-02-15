@@ -33,3 +33,6 @@ This is a list of products created using the package.
 
 ### [T.M. van Dalen](https://github.com/timvdalen)
 * [Trouble in Wealdham](https://www.dmsguild.com/product/350176/Trouble-in-Wealdham)
+* [Veratrem's Tribal Siege](https://www.dmsguild.com/product/363802/Veratrems-Tribal-Siege--a-Storm-Kings-Thunder-adventure)
+* [Shrine to Talos](https://www.dmsguild.com/product/371215/Shrine-to-Talos--A-Wild-Beyond-the-Witchlight-adventure)
+* [Amulet at Watcher's Pool](https://www.drivethrurpg.com/product/384693/Amulet-at-Watchers-Pool-5E)
